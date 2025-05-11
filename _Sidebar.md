@@ -3,3 +3,4 @@
 ### [[Shards]]
 * [[Shardblades]]
 * [[Shardplate]]
+* [[Shardbearers]]
