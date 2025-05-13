@@ -6,3 +6,4 @@
 * [[Shardbearers]]
 
 ## [[Aharietiam]]
+* [[Lore]]
