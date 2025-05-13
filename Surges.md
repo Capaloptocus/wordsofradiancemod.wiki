@@ -56,10 +56,17 @@ The Surge of Illumination, also known as _Lightweaving_, is the art of manipulat
 Press the **Toggle Power One** key (**X** by default) to enter "Illusion mode". While in this mode:
 * You are invisible.
 * **Left-click** on a block with an empty hand to be given an illusory version of that block, which you can place.
+* **Left-click** in the air with an empty hand to summon an illusory version of me.
 
 ## Transformation
 ### Explanation
+The Surge of Transformation, otherwise known as Soulcasting, allows the users to change one object into another. It is easiest to turn an object into one of the _ten essences_, but with enough experience and investiture, it is theoretically possible (within limits) to change any object into any other. It is also possible to Soulcast living creatures, though this is difficult as their souls resist it.
 ### In the mod
+Press the **Toggle Power Two** key (**C** by default) to activate "Transformation mode". While in this mode:
+1. **Left-click** on a block to set its coordinates as a starting point and that block as _block A_.
+2. **Right-click** on a block to set its coordinates as the finishing point and open up a GUI.
+3. Select an essence from the options to change every block between the starting and finishing point of type _block A_ to the selected block.
+This consumes food for every block. If you run out partway through, it ends there.
 
 ## Transportation
 ### Explanation
