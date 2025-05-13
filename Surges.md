@@ -6,7 +6,7 @@ Note: If, for some reason, you find you have access to more than two surges, the
 ### Explanation
 The Surge of Gravitation affects the way things fall. A surgebinder who can access gravitation can change how gravity affects things (called "Lashing" them) - making themselves lighter, for instance, or causing them to fall upwards instead of downwards. Many more practiced surgebinders can use this to grant themselves a form of flight.
 ### In the Mod
-Press the **Toggle Power One** key (X by default) while you have some hunger to enter "Gravitation Mode". While in this mode you will slow down until you hang stationary in the air. Also, while in gravitation mode, you can:
+Press the **Toggle Power One** key (X by default) while you have some hunger to activate "Gravitation Mode". While in this mode you will slow down until you hang stationary in the air. Also, while in gravitation mode, you can:
 * Press the **Lash Yourself** key (**Q** by default) to Lash yourself. You will then "fall" in that direction until you either lash yourself in another direction or leave gravitation mode.
 * **Hit** an entity with an empty hand to Lash them upwards, sending them soaring into the sky.
 * **Right-click** on an entity to grant them a partial Lashing upwards, making part of their weight pull them up, and part of it pull them down. This grants the entity slow-falling.
@@ -29,10 +29,17 @@ Press the **Toggle Power One** key (**X** by default) to enter Abrasion mode. Wh
 
 # Progression
 ### Explanation
+The Surge of Progression, also known as Regrowth, has two main applications. The first is healing. Using Progression on an injured person or creature can heal them, specifically by aligning their body (somewhat) with the way they see themselves. Progression can also be used to cause plants to grow.
 ### In the mod
+Press the **Toggle Power Two** key (**C** by default) to activate "Progression mode". While in this mode:
+* You will be granted Regeneration V.
+* By **right-clicking** a block, it will react as though bone meal were used on it.
+* By **right-clicking** a block, you will remove any negative effects on yourself such as wither, weakness, poison, etc.
+* By **right-clicking** an entity, you can grant them Regeneration and cure any negative effects on them.
 
 ## Illumination
 ### Explanation
+The Surge of Illumination, also known as _Lightweaving_, is the art of manipulating light to create illusions. These can be attached to things or people, and so used as disguises, or be stationary, or even move around. Experienced Lightweavers are sometimes able to warp the air in such a way as to create sound, granting their illusions voices.
 ### In the mod
 
 ## Transformation
