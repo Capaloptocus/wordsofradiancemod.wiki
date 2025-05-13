@@ -15,13 +15,17 @@ Press the **Toggle Power One** key (X by default) while you have some hunger to 
 ### Explanation
 The Surge of Division is the power to shear axons apart. Using this power, you can set the air alight or cause an object to crumble and decay, as if from centuries of age.
 ### In the mod
-Press the **Toggle Power Two** key (C by default) to enter Division mode. While in this mode, you can:
+Press the **Toggle Power Two** key (**C** by default) to enter Division mode. While in this mode, you can:
 * Create an explosion at your location by pressing the **Harmless Division Key** (**TAB** by default)
 * Cause all blocks next to you to break by **sneaking**. As the two surges which may be granted along with Division ([Gravitation](#gravitation) and [Abrasion](#abrasion)) grant extra mobility, this lends itself well to tunnelling.
 
 # Abrasion
 ### Explanation
+Abrasion is the ability to manipulate friction. The most common use of abrasion is Surgebinders using it to glide along the ground, as though skating on ice. They also can use it to make other objects slick, and near-impossible to hold. More rarely, some Surgebinders can use this Surge to increase friction, making themselves grind along the ground, and thus be harder to move. 
 ### In the mod
+Press the **Toggle Power One** key (**X** by default) to enter Abrasion mode. While in this mode:
+* You will glide along the ground, including up steps 1 block high. If moving along flat ground, this will allow you to move faster than any other method of transport (except perhaps boats on ice).
+* You may **right-click** on an entity to make them slick, making them slide along the ground and drop any item in their hand.
 
 # Progression
 ### Explanation
