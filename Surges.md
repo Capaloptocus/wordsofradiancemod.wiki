@@ -41,6 +41,9 @@ Press the **Toggle Power Two** key (**C** by default) to activate "Progression m
 ### Explanation
 The Surge of Illumination, also known as _Lightweaving_, is the art of manipulating light to create illusions. These can be attached to things or people, and so used as disguises, or be stationary, or even move around. Experienced Lightweavers are sometimes able to warp the air in such a way as to create sound, granting their illusions voices.
 ### In the mod
+Press the **Toggle Power One** key (**X** by default) to enter "Illusion mode". While in this mode:
+* You are invisible.
+* **Left-click** on a block with an empty hand to be given an illusory version of that block, which you can place.
 
 ## Transformation
 ### Explanation
