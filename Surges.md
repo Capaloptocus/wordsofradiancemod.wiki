@@ -17,7 +17,7 @@ The Surge of Division is the power to shear axons apart. Using this power, you c
 ### In the mod
 Press the **Toggle Power Two** key (C by default) to enter Division mode. While in this mode, you can:
 * Create an explosion at your location by pressing the **Harmless Division Key** (**TAB** by default)
-* Cause all blocks next to you to break by **sneaking**. As the two surges which may be granted along with Division ([[Gravitation]] and [[Abrasion]]) grant extra mobility, this lends itself well to tunnelling.
+* Cause all blocks next to you to break by **sneaking**. As the two surges which may be granted along with Division ([Gravitation] and [Abrasion]) grant extra mobility, this lends itself well to tunnelling.
 
 # Abrasion
 ### Explanation
