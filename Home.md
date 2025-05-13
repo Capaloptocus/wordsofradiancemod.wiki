@@ -1,3 +1,3 @@
 Welcome to the wordsofradiancemod wiki!
 
-The first few articles - [[The Heralds and the Knights Radiant]], [[Shards]], and Spren - are all spoiler free. Beyond those pages, further ones contain potentially major spoilers for the Stormlight Archive, so read at your own risk.
+The first few articles - [[The Heralds and the Knights Radiant]], [[Shards]], and Spren - are all spoiler free. The page Aharietiam contains information revealed in the first chapter of The Way of Kings, but which almost no-one on Roshar would know, so whether you read it depends on how much you want to know, compared to what your character in the RPG might know. Beyond those pages, further ones contain potentially major spoilers for the Stormlight Archive, so read at your own risk.
