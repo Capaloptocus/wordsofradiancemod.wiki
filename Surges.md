@@ -6,25 +6,46 @@ Note: If, for some reason, you find you have access to more than two surges, the
 ### Explanation
 The Surge of Gravitation affects the way things fall. A surgebinder who can access gravitation can change how gravity affects things (called "Lashing" them) - making themselves lighter, for instance, or causing them to fall upwards instead of downwards. Many more practiced surgebinders can use this to grant themselves a form of flight.
 ### In the Mod
-Press the **Toggle Power One** key (X by default) while you have some hunger to enter "Gravitation Mode". While in this mode, you can:
+Press the **Toggle Power One** key (X by default) while you have some hunger to enter "Gravitation Mode". While in this mode you will slow down until you hang stationary in the air. Also, while in gravitation mode, you can:
 * Press the **Lash Yourself** key (**Q** by default) to Lash yourself. You will then "fall" in that direction until you either lash yourself in another direction or leave gravitation mode.
 * Hit an entity with an empty hand to Lash them upwards, sending them soaring into the sky.
 * Right-click on an entity to grant them a partial Lashing upwards, making part of their weight pull them up, and part of it pull them down. This grants the entity slow-falling.
 
 # Division
+### Explanation
+The Surge of Division is the power to shear axons apart. Using this power, you can set the air alight or cause an object to crumble and decay, as if from centuries of age.
+### In the mod
+Press the **Toggle Power Two** key (C by default) to enter Division mode. While in this mode, you can:
+* Cause an explosion at your location by pressing the **Harmless Division Key** (**TAB** by default)
 
 # Abrasion
+### Explanation
+### In the mod
 
 # Progression
+### Explanation
+### In the mod
 
 ## Illumination
+### Explanation
+### In the mod
 
 ## Transformation
+### Explanation
+### In the mod
 
 ## Transportation
+### Explanation
+### In the mod
 
 ## Cohesion
+### Explanation
+### In the mod
 
 ## Tension
+### Explanation
+### In the mod
 
 ## Adhesion
+### Explanation
+### In the mod
