@@ -1,0 +1,1 @@
+Note: This is a mod I made for my friends in preparation for the cosmere RPG. Since I have to make this public to add a wiki, if you have found this by accident, check out the Radiant mod on Modrinth.
