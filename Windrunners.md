@@ -1,4 +1,4 @@
-Windrunners bond with **Honourspren**, and have access to the [[Surges]] of _adhesion_ and _gravitation_. Their Ideals focus around protection. They are associated with the Herald Jezrien, King of Heralds and Herald of Kings, the sapphire polestone, and the colour blue.
+Windrunners bond with **Honourspren**, and have access to the surges of [_adhesion_](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#adhesion) and [_gravitation_](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#gravitation). Their Ideals focus around protection. They are associated with the Herald Jezrien, King of Heralds and Herald of Kings, the sapphire polestone, and the colour blue.
 
 ## The Second Ideal of the Windrunners
 
