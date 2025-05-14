@@ -18,4 +18,4 @@ After swearing this Ideal, a Windrunner gains the ability to manifest their Hono
 
     I accept that there will be those who I cannot protect.
 
-After swearing this Ideal, a Windrunner is able to summon blue [[Shardplate]] to protect themselves! Do this using the **Summon Plate** key, **`** by default. At any point, you can dismiss the Plate by pressing the same Key. Before swearing this ideal, a Windrunner player must first have the achievement for repairing wolf armour.
+After swearing this Ideal, a Windrunner is able to summon blue [[Shardplate]] to protect themselves. Do this using the **Summon Plate** key (**`** by default). Windrunner Plate is made of windspren. At any point, you can dismiss the Plate by pressing the same Key. Before swearing this ideal, a Windrunner player must first have the achievement for repairing wolf armour.
