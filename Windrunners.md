@@ -1,1 +1,1 @@
-[Gravitation](#gravitation)
+Windrunners bond with **Honourspren**, and have access to the [[Surges]] of _adhesion_ and _gravitation_. Their Ideals focus around protection. They are associated with the Herald Jezrien, King of Heralds and Herald of Kings, the sapphire polestone, and the colour blue.
