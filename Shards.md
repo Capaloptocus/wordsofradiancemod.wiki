@@ -1,1 +1,1 @@
-When the Knights Radiant disappeared, they left behind wonderous relics: [[Shardblades]], and Shardplate.
+When the Knights Radiant disappeared, they left behind wonderous relics: [[Shardblade]]s, and [[Shardplate]].
