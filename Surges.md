@@ -1,4 +1,4 @@
-The ten surges represent the fundamental forces by which the Universe is held together. Gravitation, surface tension, the strong axial force, etc. Some represent more abstract ideas, such as Transformation and Transportation. Surgebinding requires _Investiture_ to fuel it - a kind of magical energy. In the Stormlight Archive, the main source of investiture used is Stormlight, light left in gemstones by the great storms that sweep across the land periodically. In this mod, it uses the player's hunger bar to fuel their powers.
+The ten surges represent the fundamental forces by which the Universe is held together. Gravitation, surface tension, the strong axial force, etc. Some represent more abstract ideas, such as Transformation and Transportation. Surgebinding requires _Investiture_ to fuel it - a kind of magical energy. In the Stormlight Archive, the main source of investiture used is Stormlight, light left in gemstones by the great storms that sweep across the land periodically. In this mod, it uses the player's hunger bar to fuel their powers. One-time effects, like giving an effect to another entity, takes a portion of the players food immediately. Continuous effects, like Lashing yourself,  will drain it continuously.
 
 Note: If, for some reason, you find you have access to more than two surges, they _should_, for the most part, be organised in priority order, with the same order as below. For instance, if you managed to bond with two Honourblades (which shouldn't be possible), you would be granted the two surges highest on this list. Again, that's just in theory. In practice, it gets a little glitchy if you can get access to more than two surges. Still, it shouldn't permanently change anything, so in this case you can always just unbond the Honourblade and, if necessary, reset your active surges by dying.
 
@@ -90,8 +90,15 @@ Press the **Toggle Power Two** key (**C** by default) to activate "Cohesion mode
 
 ## Tension
 ### Explanation
+The Surge of Tension, otherwise known as the **Surge of Soft Axial Interconnection**, is the ability to alter the stiffness of an object, for example making a flexible item rigid. Surgebinders with access to Tension were known as especially dangerous as they could use almost anything as a weapon, grabbing a piece of clothing or a ribbon and making it as hard as iron.
 ### In the mod
+Press the **Toggle Power One** key (**X** by default) to enter "Tension mode". While in this mode:
+* **Right-click** with a tool, weapon, or piece of armour in your hand to make it as hard and effective as netherite. You can change it back to normal by **right-clicking** with it in your hand again, or when you run out of food.
 
 ## Adhesion
 ### Explanation
+The Surge of Adhesion is the power to bind things together. Using this Surge, a surgebinder can cover the ground or an object with glowing power, making anything that comes into contact with it stick with an unbreakable bond. Some Surgebinders have used this to stick stones or other objects to the wall, then detach them by withdrawing their power, allowing them to climb where there were previously no handholds.
 ### In the mod
+Press the **Toggle Power Two** key (**C** by default) to enter "Adhesion mode". While in this mode:
+* **Right-click** on the ground to cover that part of the ground with adhesive. Any entity coming into contact with this adhesive will find themselves stuck to it. This adhesive disappears if you turn off your adhesion or get too far away.
+* **Right-click** on a block while holding cobblestone in your hand to stick the stones to the block, allowing you to climb using them. They will pop off the wall if you leave adhesion mode or get too far away.
