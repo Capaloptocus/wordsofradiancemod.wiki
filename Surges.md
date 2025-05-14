@@ -70,11 +70,23 @@ This consumes food for every block. If you run out partway through, it ends ther
 
 ## Transportation
 ### Explanation
+The Surge of Transportation, has a few applications. For one, surgebinders with access to Transportation can often glimpse into _Shadesmar_, also called the _Cognitive Realm_. In this place, many spren manifest differently, as for most this is their native realm. Additionally, souls in the physical realm are reflected here as small lights. Glimpsing into Shadesmar will reveal nearby souls, and potentially voidspren or other such entities.
+The Surge of Transportation can also be used to move into Shadesmar fully. Most Surgebinders with access to this art can slip into Shadesmar alone. More practiced users can create _Elsegates_, temporary portals, that lead from the Physical Realm to the Cognitive.
+Finally, uniquely skilled Surgebinders may be able to use Transportation to _Elsecall_, creating Elsegates that lead from one part of the Physical Realm to another. In one instance, this was used to allow a large number of humans to migrate directly from one planet to another (usually, the only way to move between planets is by travelling through Shadesmar. Since people tend to think of 'space' as one singular place, the space between planets in the Cognitive Realm is considerably smaller than in the Physical Realm)
 ### In the mod
+Press the **Toggle Power One** key (**X** by default) to enter "Transportation mode". While in this mode:
+* **Sneak** to highlight nearby entities (glimpsing into Shadesmar).
+* **Right-click** to teleport yourself ~10 blocks in the direction you're looking.
+* Press the **Elsecall** button to transfer yourself to the cognitive realm (be warned - this can be dangerous! Shadesmar is not the safest of places).
 
 ## Cohesion
 ### Explanation
+The Surge of Cohesion, sometimes known as **Stoneshaping** or the **Surge of Strong Axial Interconnection**, is the ability to manipulate objects at a molecular level. Using this power, a surgebinder is able to manipulate objects (stone in particular) as though they were made of clay. Other surgebinders have used this surge to move through stone, as if in a current underwater that they controlled. While any investiture resists surgebinding to an extent, this is especially true of Cohesion - even a small amount of Stormlight infused in an object will prevent the use of Cohesion upon it, and similarly it cannot be used on living creatures, as the soul is made of investiture.
 ### In the mod
+Press the **Toggle Power Two** key (**C** by default) to activate "Cohesion mode". While in this mode:
+* **Right-click** on a block (that hasn't ever been alive, unlike say wood) to make it soft enough to move through.
+* **Sneak** while standing on a suitable block to sink into the ground.
+* Press the **Stoneshaping, Mass** key (**TAB by default**) to turn a large part of the ground around you into a liquid-like substance. This will suck down hostile entities.
 
 ## Tension
 ### Explanation
