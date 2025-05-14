@@ -10,4 +10,10 @@ After swearing this Ideal, a Windrunner in this mod gains access to both of thei
 
     I will protect even those I hate.
 
-After swearing this Ideal, a Windrunner gains the ability to manifest their Honourspren as a [[Shardblade]]!
+After swearing this Ideal, a Windrunner gains the ability to manifest their Honourspren as a [[Shardblade]]! A Radiant Blade doesn't need a gemstone to be attached to be summonned/dismissed. Further, you can summon the Blade even if you're holding something (you will drop it), and if you attack with an empty hand, the Blade will appear, as your spren is already there! Before swearing this Ideal, a Windrunner player must have the Hero of the Village achievement, having protected the villagers from the raiders.
+
+## The Fourth Ideal of the Windrunners
+
+    I accept that there will be those who I cannot protect.
+
+After swearing this Ideal, a Windrunner is able to summon blue [[Shardplate]] to protect themselves! Do this using the **Summon Plate** key, **`** by default. At any point, you can dismiss the Plate by pressing the same Key.
