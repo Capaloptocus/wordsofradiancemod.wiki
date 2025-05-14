@@ -1,0 +1,1 @@
+Skybreakers bond with Highspren, and have access to the [[Surges]] of adhesion and [gravitation](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges/Gravitation). Their Ideals focus around protection. They are associated with the Herald Jezrien, King of Heralds and Herald of Kings, the sapphire polestone, and the colour blue.
