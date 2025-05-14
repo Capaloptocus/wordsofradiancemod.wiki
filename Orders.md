@@ -5,6 +5,8 @@ The Knights Radiant were organised into ten orders. Each order gained access to 
 
 These words, a motto and an oath, were the foundation of the Ideals of the Knights Radiant, and each knight's journey of understanding the words was unique. Through their bond with their spren, the Knights Radiant gained access to two surges, along with the ability to draw in and use Stormlight.
 
+Each order of knights has several associations in Vorin culture. Here, I'll mention the associated _Herald_, _gemstone_, and _colour_.
+
 The Ten Orders of Radiants are:
 * [[Windrunners]]
 * [[Skybreakers]]
