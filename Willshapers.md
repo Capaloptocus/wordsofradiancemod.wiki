@@ -31,4 +31,4 @@ In order to swear this ideal, the Willshaper must have have demonstrated their d
 * Win a Raid
 * Discover every Overworld biome
 
-After attaining this ideal, the Willshaper is able to summon their own [[Shardplate]]! Willshaper Plate is made of lightspren. Summon it by pressing the **Summon Plate Key** (**`** by default). This Plate can be summoned or dismissed at will.
+After attaining this ideal, the Willshaper is able to summon their own [[Shardplate]]! Willshaper Plate is made of joyspren. Summon it by pressing the **Summon Plate Key** (**`** by default). This Plate can be summoned or dismissed at will.
