@@ -19,7 +19,7 @@ In order to swear this ideal, the Willshaper must have have demonstrated their d
 * Locate a Nether Fortress
 * Find a Bastion
 * Find a Stronghold
-*Free a zombie villager from their curse
+* Free a zombie villager from their curse
 
 After attaining this ideal, the Willshaper is able to summon their lightspren as a [[Shardblade]]! This Blade can be summoned even if you are holding something (you'll drop it!), or by attacking the air with an empty hand, as your spren can anticipate when they are needed!
 
