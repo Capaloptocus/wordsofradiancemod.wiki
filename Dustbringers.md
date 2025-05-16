@@ -1,6 +1,6 @@
 Dustbringers bond with Ashspren, and have access to the surges of [division](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#division) and [abrasion](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#abrasion). The Ashspren appear as cracks along the ground or in the air, and when they move they seem to burn through objects. The Dustbringers are associated with the Herald Chanaranach, the ruby polestone, and the colour red.
 
-The Dustbringers believe that great power requires great will to control it, and their ideals are focussed around self-mastery and control.
+> Dustbringer oaths were themed toward responsibility. They were led to understand that the powers they used needed to be properly channeled, much as their own desires and wills needed proper form and shape. As a Dustbringer moved through the oaths, they were taught greater powers of destruction—and are one of the only orders where their abilities weren’t all available at the beginning, but instead were delivered slowly, as they made the proper oaths. Each oath led to a greater understanding of power, the nature of holding it, and the associated responsibility.
 
 As with most, the ideals of the Dustbringers are currently unknown, beyond the first. And so, for the unknown ideals, you currently need only say "I will", followed by whatever you feel is appropriate, to achieve the ideal. You still need the appropriate prerequisites. (This will be updated when the RPG is released).
 
@@ -8,7 +8,7 @@ As with most, the ideals of the Dustbringers are currently unknown, beyond the f
 
     I will seek self-mastery
 
-After swearing this ideal, the Dustbringer gains access to their surges. After swearing this ideal, an ashspren is summoned, bonded to the Dustbringer.
+After swearing this ideal, the Dustbringer gains access to abrasion. After swearing this ideal, an ashspren is summoned, bonded to the Dustbringer.
 
 ## The Third Ideal of the Dustbringers
     I will 
