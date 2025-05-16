@@ -2,7 +2,7 @@ Dustbringers bond with Ashspren, and have access to the surges of [division](htt
 
 The Dustbringers believe that great power requires great will to control it, and their ideals are focussed around self-mastery and control.
 
-As with most, the ideals of the Dustbringers are currently unknown, beyond the first. And so, for the unknown ideals, you currently need only say "I will", followed by whatever you feel is appropriate, to achieve the ideal. You still need the appropriate prerequisites.
+As with most, the ideals of the Dustbringers are currently unknown, beyond the first. And so, for the unknown ideals, you currently need only say "I will", followed by whatever you feel is appropriate, to achieve the ideal. You still need the appropriate prerequisites. (This will be updated when the RPG is released).
 
 ## The Second Ideal of the Dustbringers
 
