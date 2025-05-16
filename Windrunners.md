@@ -1,6 +1,6 @@
 Windrunners bond with **Honourspren**, and have access to the surges of [adhesion](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#adhesion) and [gravitation](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#gravitation). They are associated with the Herald Jezerezeh, King of Heralds and Herald of Kings, the sapphire polestone, and the colour blue.
 
-The ideals of the Windrunners focus around protecting others.
+> Windrunner oaths are themed toward protection, particularly defending innocents or those who are unable to protect themselves.
 
 ## The Second Ideal of the Windrunners
 
