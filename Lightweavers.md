@@ -1,6 +1,8 @@
 Lightweavers bond with Cryptics, spren of the fundamental mathematics underpinning the laws of the cosmere, and have access to the surges of [transformation](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#transformation) and [illumination](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#illumination). The Cryptics appear as strange, constantly-shifting patterns in whatever object they are on, seeming to raise the object's surface with ridges that swirl and change. The Lightweavers are associated with the Herald Shalash, the garnet polestone, and a pinkish-red colour.
 
-The Lightweavers are unique in their ideals. They share the First Ideal with the other orders, but beyond that, a Lightweaver progresses by acknowledging deep truths about themselves, often which they have previously refused to accept. Since you need a unique second ideal for each order with the way this mod works, there is a placeholder second ideal for the Lightweavers.
+> Lightweaver oaths are an oddity, perhaps because their spren tend to be the oddest among all Radiant spren. Instead of speaking specific words, or even words along a certain theme, Lightweavers speak truths about themselves—things they must admit to themselves in order to progress as people. It is theorized that because Lightweavers live on the line between reality and fiction, it is important for them to be able to separate the real from the lie, and only with the proper ability to do so can they move forward.
+
+Since you need a unique second ideal for each order with the way this mod works, there is a placeholder second ideal for the Lightweavers.
 
 You will still need the appropriate prerequisites to progress. At present, you may advance as a Lightweaver by typing one of the following "truths" in the chat, after achieving the necessary advancements.
 
