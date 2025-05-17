@@ -1,1 +1,1 @@
-Note: This is a mod I made for my friends in preparation for the Cosmere RPG. Since I have to make this public to add a wiki, if you have found this by accident, check out the Radiant mod on Modrinth, from which this draws much inspiration.
+Note: This is a mod I made for my friends in preparation for the Cosmere RPG. Since I have to make this public to add a wiki, if you have found this by accident, check out the Radiant mod on Modrinth, from which this draws much inspiration. Also the code in this repository is very out of date, since I only made this for the wiki.
