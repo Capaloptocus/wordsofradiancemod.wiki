@@ -6,3 +6,6 @@ The main way to acquire Shards here is to challenge _Shardbearers_, a unique mob
 
 ### First Fight
 Once you are prepared, go to the block in the middle of the arena and right-click on it to challenge a Shardbearer. Your opponent will appear, and the fight will ensue.
+
+### Further Fights
+To fight again in the same arena, you will need to wager your Shardblade. To do this, **right-click** on the block in the middle of the arena with an **unbonded Shardblade with a gemstone on the hilt**. The Blade will remain there until the Shardbearer is dead.
