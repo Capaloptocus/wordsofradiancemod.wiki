@@ -77,7 +77,8 @@ Finally, uniquely skilled Surgebinders may be able to use Transportation to _Els
 Press the **Toggle Power One** key (**X** by default) to enter "Transportation mode". While in this mode:
 * **Sneak** to highlight nearby entities (glimpsing into Shadesmar).
 * **Right-click** to teleport yourself ~10 blocks in the direction you're looking.
-* Press the **Elsecall** button to transfer yourself to the cognitive realm (be warned - this can be dangerous! [[Shadesmar]] is not the safest of places).
+* Press the **Elsecall** button (**B** by default) to transfer yourself to the cognitive realm.
+* Press the **Else Gate Key (Nether)** (**N** by default) to transport yourself to the nether or back.
 
 ## Cohesion
 ### Explanation
