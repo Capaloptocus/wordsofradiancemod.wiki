@@ -4,6 +4,7 @@
 * [[Shardblade]]
 * [[Shardplate]]
 * [[Shardbearers]]
+### [[Spren]]
 
 ## [[Aharietiam]]
 * [[Lore]]
