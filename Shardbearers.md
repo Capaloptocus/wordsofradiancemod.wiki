@@ -1,1 +1,8 @@
-While Blades or Plate may be found as rare loot (if implemented, idk if I'll do that atm), the best way to acquire either is by killing a Shardbearer. These will spawn in conditions I don't know yet as I'm writing this before I add the Shardbearer mob. Either way, killing one will drop a full suit of Plate and a Blade, the latter of which a player may bond by adding a gemstone to the pommel.
+I had a whole bit here about how I was writing this before implementing shardbearers, and wasn't gonna update it after. Sadly, though, the implementation is more involved than I'd anticipated, so here ya go.
+
+## The Arena
+### Preparation
+The main way to acquire Shards here is to challenge _Shardbearers_, a unique mob that is equipped with [[Shardplate]] and a [[Shardblade]]. To challenge one, you must first go to the Arena, a structure that spawns in any suitably flat and non-foresty biome. **Before entering the arena, make sure you have at least an enchanted chestplate**. You don't have to, of course, but if you're wearing a chestplate that isn't enchanted or Shardplate and you get hit with a Blade, your eyes will burn, so yk.
+
+### First Fight
+Once you are prepared, go to the block in the middle of the arena and right-click on it to challenge a Shardbearer. Your opponent will appear, and the fight will ensue.
