@@ -33,5 +33,6 @@
 * [[Willshapers]]
 * [[Stonewards]]
 * [[Bondsmiths]]
+## [[Gemstones]]
 ## [[Oathbreakers]]
 # [[Shadesmar]] - The Cognitive Realm
