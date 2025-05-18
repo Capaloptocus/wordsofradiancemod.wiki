@@ -16,7 +16,7 @@ Note: If, for some reason, you find you have access to more than two surges, the
 
 # Gravitation
 ### Explanation
-The Surge of Gravitation affects the way things fall. A surgebinder who can access gravitation can change how gravity affects things (called "Lashing" them) - making themselves lighter, for instance, or causing them to fall upwards instead of downwards. Many more practiced surgebinders can use this to grant themselves a form of flight.
+The Surge of Gravitation affects the way things fall. A surgebinder who can access gravitation can change how gravity affects things (called "Lashing" them) - making themselves lighter, for instance (by causing a part of their weight to pull them up instead of down), or causing them to fall upwards instead of downwards. Many more practiced surgebinders can use this to grant themselves a form of flight.
 ### In the Mod
 Press the **Toggle Power One** key (X by default) while you have some hunger to activate "Gravitation Mode". While in this mode you will slow down until you hang stationary in the air. Also, while in gravitation mode, you can:
 * Press the **Lash Yourself** key (**Q** by default) to Lash yourself. You will then "fall" in that direction until you either lash yourself in another direction or leave gravitation mode.
