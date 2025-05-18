@@ -61,12 +61,27 @@ Press the **Toggle Power One** key (**X** by default) to enter "Illusion mode". 
 ## Transformation
 ### Explanation
 The Surge of Transformation, otherwise known as Soulcasting, allows the users to change one object into another. It is easiest to turn an object into one of the _ten essences_, but with enough experience and investiture, it is theoretically possible (within limits) to change any object into any other. It is also possible to Soulcast living creatures, though this is difficult as their souls resist it.
+
+The Ten Essences are subsets of matter that Vorin theology uses to describe the world, so everything that exists supposedly is made up of these things.
 ### In the mod
 Press the **Toggle Power Two** key (**C** by default) to activate "Transformation mode". While in this mode:
 1. **Left-click** on a block to set its coordinates as a starting point and that block as _block A_.
 2. **Right-click** on a block to set its coordinates as the finishing point and open up a GUI.
 3. Select an essence from the options to change every block between the starting and finishing point of type _block A_ to the selected block.
 This consumes food for every block. If you run out partway through, it ends there.
+
+| Number    | Herald       | Gemstone   | Essence      | Soulcasting Properties      | Minecraft Block Used |
+| --------- | ------------ | ---------- | ------------ | --------------------------- | -------------------- |
+| 1 (Jes)   | Jezerezeh    | Sapphire   | Zephyr       |  Air, Translucent Gas       | Air                  |
+| 2 (Nan)   | Nalan        | Smokestone | Vapor        |  Smoke, Opaque gas, Fog     | Smoke                |
+| 3 (Chach) | Chananranach | Ruby       | Spark        |  Fire                       | Fire                 |
+| 4 (Vev)   | Vedeledev    | Diamond    | Lucentia     |  Crystal, Quartz, Glass     | Quartz               |
+| 5 (Palah) | Pailiah      | Emerald    | Pulp         |  Wood, Moss, Plants         | Oak logs             |
+| 6 (Shash) | Shalash      | Garnet     | Blood        |  Blood, All Non-Oil Liquids | Water                |
+| 7 (Betab) | Battah       | Zircon     | Tallow       |  All Kinds Of Oil           | Coal                 |
+| 8 (Kak)   | Kelek        | Amethyst   | Foil         |  Metal                      | Iron Blocks          |
+| 9 (Tanat) | Talenelat    | Topaz      | Talus        |  Rock and Stone             | Stone                |
+| 10 (Ishi) | Ishi         | Heliodor   | Sinew        |  Flesh, Meat                | Bone Blocks          |
 
 ## Transportation
 ### Explanation
