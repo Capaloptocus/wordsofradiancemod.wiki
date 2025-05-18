@@ -76,14 +76,14 @@ This consumes food for every block. If you run out partway through, it ends ther
 | 2 (Nan)   | Nalan        | Smokestone | Vapor        |  Smoke, Opaque gas, Fog     | Smoke                |
 | 3 (Chach) | Chananranach | Ruby       | Spark        |  Fire                       | Fire                 |
 | 4 (Vev)   | Vedeledev    | Diamond    | Lucentia     |  Crystal, Quartz, Glass     | Quartz               |
-| 5 (Palah) | Pailiah      | Emerald    | Pulp         |  Wood, Moss, Plants         | Oak logs             |
+| 5 (Palah) | Pailiah      | Emerald    | Pulp         |  Wood, Moss, Plants         | Hay Bales            |
 | 6 (Shash) | Shalash      | Garnet     | Blood        |  Blood, All Non-Oil Liquids | Water                |
 | 7 (Betab) | Battah       | Zircon     | Tallow       |  All Kinds Of Oil           | Coal                 |
 | 8 (Kak)   | Kelek        | Amethyst   | Foil         |  Metal                      | Iron Blocks          |
 | 9 (Tanat) | Talenelat    | Topaz      | Talus        |  Rock and Stone             | Stone                |
 | 10 (Ishi) | Ishi         | Heliodor   | Sinew        |  Flesh, Meat                | Bone Blocks          |
 
-> Note: Hay bales may be better than oak logs for Pulp, since one of the most useful uses of Soulcasters in the books is to use emeralds to create food. Feedback would be appreciated if any of you end up using Transformation frequently.
+> Note: I'm undecided between hay bales and oak logs for pulp at the moment, so feedback would be appreciated! Oak logs seem good because wood is useful, but then one of the main uses for Soulcasters in the books (since there are devices that can Soulcast) is to turn stones into food. Also, since the magic in the mod is fueled by food, it seems a good idea to make it easily accessible. Idk, like I say, I'd love peoples' opinions.
 
 ## Transportation
 ### Explanation
