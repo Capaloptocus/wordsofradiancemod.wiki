@@ -5,7 +5,7 @@ The First Ideal for every order of Radiants was the same:
 
 These words, a motto and an oath, were the foundation of the Ideals of the Knights Radiant, and each knight's journey of understanding the words was unique. Through their bond with their spren, the Knights Radiant gained access to two surges, along with the ability to draw in and use Stormlight.
 
-Each order of knights has several associations in Vorin culture. Here, I'll mention the associated _Herald_, _gemstone_, and _colour_.
+The number 10 is important in the Vorin religion. As such, a lot of things are tied together - each number from one to ten has an associated _Herald_, _gemstone_, _soulcasting focus_ (one of the _ten essences_), _colour_, _body focus_, attribute, and so on. Here, I'll mention the associated _Herald_, _gemstone_, and _colour_ for each.
 
 The Ten Orders of Radiants are:
 * [[Windrunners]]
