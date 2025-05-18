@@ -10,7 +10,7 @@
 * [[Lore]]
 * [[In the mod]]
 
-# The Knights Radiant
+# [[The Knights Radiant]]
 ## [[Surges]]
 * [Gravitation](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#gravitation)
 * [Division](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#division)
