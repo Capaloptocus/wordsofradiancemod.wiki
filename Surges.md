@@ -83,6 +83,8 @@ This consumes food for every block. If you run out partway through, it ends ther
 | 9 (Tanat) | Talenelat    | Topaz      | Talus        |  Rock and Stone             | Stone                |
 | 10 (Ishi) | Ishi         | Heliodor   | Sinew        |  Flesh, Meat                | Bone Blocks          |
 
+> Note: Hay bales may be better than oak logs for Pulp, since one of the most useful uses of Soulcasters in the books is to use emeralds to create food. Feedback would be appreciated if any of you end up using Transformation frequently.
+
 ## Transportation
 ### Explanation
 The Surge of Transportation, has a few applications. For one, surgebinders with access to Transportation can often glimpse into _Shadesmar_, also called the _Cognitive Realm_. In this place, many spren manifest differently, as for most this is their native realm. Additionally, souls in the physical realm are reflected here as small lights. Glimpsing into Shadesmar will reveal nearby souls, and potentially voidspren or other such entities.
