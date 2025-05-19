@@ -1,6 +1,7 @@
 Willshapers bond with Lightspren, and have access to the surges of [cohesion](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#cohesion) and [transportation](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#transportation). The Lightspren appear as a small ball of light, often trailing a tail of light like a comet. The Willshapers are associated with the Herald Kelek, the amethyst polestone, and the colour purple.
 
-> The Willshapers believe strongly that all people should be free to make their own choices. Their oaths are themed toward freedom and letting people be free to express themselves and make their own way in life.
+> The Willshapers believe strongly that all people should be free to make their own choices. Their oaths are themed toward freedom and letting people be free to express themselves and make their own way in life. - _Brandon Sanderson_
+ 
 
 In the present day on Roshar, the Lightspren refuse radiant bonds with humans, the only known living Willshapers being Singers.
 
@@ -15,7 +16,7 @@ After swearing this ideal, the Willshaper gains access to their surges. After sw
 ## The Third Ideal of the Willshapers
     I will ...
 
-In order to swear this ideal, the Willshaper must have have demonstrated their dedication to freedom and adventure in one of the following ways:
+In order to swear this ideal, the Willshaper must have have demonstrated their longing for freedom and adventure in one of the following ways:
 * Locate a Nether Fortress
 * Find a Bastion
 * Find a Stronghold
@@ -25,7 +26,7 @@ After attaining this ideal, the Willshaper is able to summon their lightspren as
 
 ## The Fourth Ideal of the Willshapers
     I will 
-In order to swear this ideal, the Willshaper must have have demonstrated their dedication to freedon and adventure in one of the following ways:
+In order to swear this ideal, the Willshaper must have have demonstrated their longing for freedom and adventure in one of the following ways:
 * Explore all Nether biomes
 * Free the End
 * Win a Raid
