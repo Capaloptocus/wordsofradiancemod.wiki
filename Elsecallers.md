@@ -1,6 +1,6 @@
 Elsecallers bond with Inkspren, and have access to the surges of [transformation](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#transformation) and [transportation](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#transportation). The Inkspren appear as inky people, black with an iridescent sheen, and can choose how large or small they are. The Elsecallers are associated with the Herald Battah, the zircon polestone, and a dark aqua colour.
 
-> Elsecaller oaths are, like those of the Lightweavers or Skybreakers, themed toward the individual. In this case, the theme is progress — becoming better with each oath, seeking to explore their true potential and reach it.
+> Elsecaller oaths are, like those of the Lightweavers or Skybreakers, themed toward the individual. In this case, the theme is progress — becoming better with each oath, seeking to explore their true potential and reach it. - _Brandon Sanderson_
 
 In the present day on Roshar, the Inkspren refuse radiant bonds. Only one Elsecaller is known to exist.
 
