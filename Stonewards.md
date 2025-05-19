@@ -1,6 +1,6 @@
 Stonewards bond with Peakspren, and have access to the surges of [cohesion](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#cohesion) and [tension](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#tension). The Peakspren appear as small people made of stone. They can enter rock at one point and leave at another. The Stonewards are associated with the Herald Talenelat, the topaz polestone, and the colour orange.
 
-> Stoneward oaths focus on team dynamics, on learning to work with others, and on being there for those who need them. They put the interests of others before their own, and will not bend their Ideals for the sake of convenience.
+> Stoneward oaths focus on team dynamics, on learning to work with others, and on being there for those who need them. They put the interests of others before their own, and will not bend their Ideals for the sake of convenience. - _Brandon Sanderson_
 
 As with most, the ideals of the Stonewards are currently unknown, beyond the first. And so, for the unknown ideals, you currently need only say "I will", followed by whatever you feel is appropriate, to achieve the ideal. You still need the appropriate prerequisites. (This will be updated when the RPG is released).
 
