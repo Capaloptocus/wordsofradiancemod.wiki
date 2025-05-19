@@ -1,6 +1,6 @@
 Edgedancers bond with Cultivationspren, and have access to the surges of [progression](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#progression) and [abrasion](https://github.com/Capaloptocus/wordsofradiancemod/wiki/Surges#abrasion). The Cultivationspren appears as vines with chunks of crystal in, which appear to grow across surfaces as they move. The Edgedancers are associated with the Herald Vedeledev, the diamond polestone, and the colour white.
 
-> Edgedancer oaths are themed around remembering the ordinary people of the world—those who aren’t powerful generals or Radiants. Too often, the actions of the powerful have terrible effects on the people with no voice, and the Edgedancers consider it their solemn duty to remember that the people are the ones they truly serve.
+> Edgedancer oaths are themed around remembering the ordinary people of the world—those who aren’t powerful generals or Radiants. Too often, the actions of the powerful have terrible effects on the people with no voice, and the Edgedancers consider it their solemn duty to remember that the people are the ones they truly serve. - _Brandon Sanderson_
 
 As with most, the Fourth Ideal of the Edgedancers is currently unknown. And so, for the unknown ideal, you currently need only say "I will", followed by whatever you feel is appropriate, to achieve the ideal. You still need the appropriate prerequisites.
 
