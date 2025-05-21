@@ -16,7 +16,7 @@ After swearing this ideal, the Dustbringer gains access to abrasion. After swear
 In order to swear this ideal, the Dustbringer must have have demonstrated their self-mastery in one of the following ways:
 * Hit the bullseye of a Target block from at least 30 meters away
 * Carefully make a Decorated Pot out of 4 Pottery Sherds
-* Protect a Villager from lightning without starting a fire
+* Return a fireball to a ghast (like in Kung Fu Panda 2)
 * Sneak near a Sculk Sensor or Warden to prevent it from detecting you
 * Walk on Powder Snow... without sinking in it
 
