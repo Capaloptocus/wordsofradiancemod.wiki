@@ -2,4 +2,15 @@ Spren are curious creatures that exist on Roshar, the planet on which the Storml
 
 Though they can be useful to judge a person's mood, it's often considered something of a faux pas to point out the spren a person has drawn - it is simply accepted that everyone will draw spren, it's a part of life.
 
-(These aren't currrently implemented in the mod)
+A number of spren appear in this mod. For the most part, these are ambient particles that have no effect on gameplay.
+* **Windspren**: On Roshar, windspren can commonly be found dancing in the air as ribbons of blue light or as translucent blue people. They are seen even more frequently just after a Highstorm. In the mod, they will appear around anyone moving especially fast, or who is very high up.
+
+* **Lifespren**: Lifespren appear as bobbing green motes of light, that may appear anywhere that plants live, particularly in areas that are especially lush. In the mod, they have a chance to appear around any crop that hasn't finished growing.
+
+* **Creationspren**: Creationspren are drawn to any act of creativity, especially arts like drawing or painting. They are silvery in colour, and take the form of things the spren saw recently. In the mod, there is a chance of attracting creationspren every time you craft something.
+
+* **Gloryspren**: Gloryspren appear as globes of golden light that burst around the head of a person feeling triumphant, or a great sense of accomplishment. In the mod, they appear whenever a player completes an achievement.
+
+* **Joyspren**: A fairly rare spren, joyspren take the form of translucent blue leaves that fall upwards around the person to whom they're drawn. In the mod, joyspren appear when you pet/interact with a tamed entity.
+
+* **Hungerspren**: Hungerspren have the appearance of tiny, buzzing, brown flies that are attracted to especially strong hunger. In the mod, they may appear when a player's food level is low enough that they can no longer sprint.
