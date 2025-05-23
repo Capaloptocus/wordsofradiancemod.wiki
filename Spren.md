@@ -14,3 +14,5 @@ A number of spren appear in this mod. For the most part, these are ambient parti
 * **Joyspren**: A fairly rare spren, joyspren take the form of translucent blue leaves that fall upwards around the person to whom they're drawn. In the mod, joyspren appear when you pet/interact with a tamed entity.
 
 * **Hungerspren**: Hungerspren have the appearance of tiny, buzzing, brown flies that are attracted to especially strong hunger. In the mod, they may appear when a player's food level is low enough that they can no longer sprint.
+
+* **Painspren**: Painspren are attracted to anyone who feels a significant amount of pain, and take the form of sinewy orange hands crawling around. After a battle, painspren can be used to identify severely injured soldiers who are still alive among the bodies, since dead men draw no spren. In the mod, they may appear whenever an entity is hurt.
