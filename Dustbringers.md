@@ -8,17 +8,18 @@ As with most, the ideals of the Dustbringers are currently unknown, beyond the f
 
     I will seek self-mastery
 
-After swearing this ideal, the Dustbringer gains access to abrasion. After swearing this ideal, an ashspren is summoned, bonded to the Dustbringer.
+After swearing this ideal, the Dustbringer gains access to abrasion. After swearing this ideal, an ashspren is summoned, bonded to the Dustbringer. First, the Dustbringer must demonstrate their self-mastery in one of the following ways:
+* Walk on Powder Snow... without sinking in it
+* Hit the bullseye of a Target block from at least 30 meters away
 
 ## The Third Ideal of the Dustbringers
     I will 
 
 In order to swear this ideal, the Dustbringer must have have demonstrated their self-mastery in one of the following ways:
-* Hit the bullseye of a Target block from at least 30 meters away
 * Carefully make a Decorated Pot out of 4 Pottery Sherds
 * Return a fireball to a ghast (like in Kung Fu Panda 2)
 * Sneak near a Sculk Sensor or Warden to prevent it from detecting you
-* Walk on Powder Snow... without sinking in it
+
 
 After attaining this ideal, the Dustbringer is able to summon their ashspren as a [[Shardblade]]! This Blade can be summoned even if you are holding something (you'll drop it!), or by attacking the air with an empty hand, as your spren can anticipate when they are needed!
 
