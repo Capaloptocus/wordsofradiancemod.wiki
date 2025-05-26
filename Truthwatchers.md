@@ -8,12 +8,15 @@ As with most, the ideals of the Truthwatchers are currently unknown, beyond the 
 
     I will seek truth
 
-After swearing this ideal, the Truthwatcher gains access to their surges. After swearing this ideal, a mistspren is summoned, bonded to the Truthwatcher.
+After swearing this ideal, the Truthwatcher gains access to their surges. After swearing this ideal, a mistspren is summoned, bonded to the Truthwatcher. To swear this ideal, a Truthwatcher must begin their search for truth by:
+* Looking at a parrot with a spyglass
+* Use a comparator to read a power output from a chiselled bookshelf.
 
 ## The Third Ideal of the Truthwatchers
     I will ...
 
 In order to swear this ideal, the Truthwatcher must have have demonstrated their dedication to uncovering truth in one of the following ways:
+* Look at a ghast with a spyglass
 * Find a Bastion
 * Brush a Suspicious block to obtain a Pottery Sherd
 
@@ -22,7 +25,7 @@ After attaining this ideal, the Truthwatcher is able to summon their mistspren a
 ## The Fourth Ideal of the Truthwatchers
     I will ...
 In order to swear this ideal, the Truthwatcher must have have demonstrated their dedication to truth in one of the following ways:
-* Loot a Bastion
+* Look at a dragon with a spyglass
 * Carefully make a Decorated Pot out of 4 Pottery Sherds
 * Plant a Sniffer Seed
 
