@@ -26,7 +26,6 @@ After attaining this ideal, the Dustbringer is able to summon their ashspren as 
 ## The Fourth Ideal of the Dustbringers
     I will 
 In order to swear this ideal, the Dustbringer must have have demonstrated their self-mastery in one of the following ways:
-* Sneak near a Sculk Sensor or Warden to prevent it from detecting you
-* Carefully make a Decorated Pot out of 4 Pottery Sherds
+* Obtain the Ender Dragon Egg.
 
 After attaining this ideal, the Dustbringer is able to summon their own [[Shardplate]]! Dustbringer Plate is made of flamespren. Summon it by pressing the **Summon Plate Key** (**`** by default). This Plate can be summoned or dismissed at will.
