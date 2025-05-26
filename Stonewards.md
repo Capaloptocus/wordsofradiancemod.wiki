@@ -8,13 +8,15 @@ As with most, the ideals of the Stonewards are currently unknown, beyond the fir
 
     I will stand when others fall.
 
-After swearing this ideal, the Stoneward gains access to their surges. After swearing this ideal, a peakspren is summoned, bonded to the Stoneward.
+After swearing this ideal, the Stoneward gains access to their surges. After swearing this ideal, a peakspren is summoned, bonded to the Stoneward. First, a Stoneward must demonstrate their dedication to working on team dynamics in one of the following ways:
+* Tame an animal.
+* Summon an iron golem.
 
 ## The Third Ideal of the Stonewards 
     I will ...
 
 In order to swear this ideal, the Stoneward must have have demonstrated their unyielding nature in one of the following ways:
-* Locate a Nether Fortress
+* Kill an enemy with an axolotl.
 * Find a Stronghold
 * Send a fireball back to a ghast
 
