@@ -9,7 +9,7 @@ You will still need the appropriate prerequisites to progress. At present, you m
     I hate mining
     I use tutorials for my builds
     I'm bad at pvp
-    I killed the wandering trader for his llamas
+    I killed the wandering trader
     I enslaved villagers
 
 ## The Second Ideal of the Lightweavers
