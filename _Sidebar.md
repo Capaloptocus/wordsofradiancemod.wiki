@@ -6,6 +6,8 @@
 * [[Shardbearers]]
 ### [[Spren]]
 
+### [[Chulls]]
+
 ## [[Aharietiam]]
 * [[Lore]]
 * [[In the mod]]
