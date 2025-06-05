@@ -1,12 +1,14 @@
 # [[Home]]
-### [[The Heralds and the Knights Radiant]]
-### [[Shards]]
+## [[The Heralds and the Knights Radiant]]
+## [[Shards]]
 * [[Shardblade]]
 * [[Shardplate]]
 * [[Shardbearers]]
-### [[Spren]]
+## [[Spren]]
 
-### [[Chulls]]
+## [[Chulls]]
+
+## [[Gemstones]]
 
 ## [[Aharietiam]]
 * [[Lore]]
@@ -35,6 +37,5 @@
 * [[Willshapers]]
 * [[Stonewards]]
 * [[Bondsmiths]]
-## [[Gemstones]]
 ## [[Oathbreakers]]
 # [[Shadesmar]] - The Cognitive Realm
